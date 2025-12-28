@@ -1,0 +1,2 @@
+# point-zero
+Gives you any Capital of every country (suprise when you put a Capital)
